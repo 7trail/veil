@@ -37,6 +37,7 @@ body.him-theme {
 body.altair-theme {
     background-color: #dddddd;
     background-image: radial-gradient(ellipse at center, #dddddd 0%, #cccccc 70%);
+    color: #222222;
 }
 
 /* Modal */
