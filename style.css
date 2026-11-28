@@ -255,6 +255,10 @@ body.altair-theme {
     color: #f39c12;
 }
 
+.content.altair-theme {
+    color: #222222;
+}
+
 /* Hide audio elements */
 audio {
     display: none;
